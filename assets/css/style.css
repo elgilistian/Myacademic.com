@@ -1,0 +1,562 @@
+/* ===============================
+   MYACADEMIC
+   Author : ChatGPT
+   Version : 2.0
+==================================*/
+
+:root{
+    --primary:#16A34A;
+    --primary-dark:#15803D;
+    --background:#F5F7FA;
+    --white:#FFFFFF;
+    --text:#1F2937;
+    --text-light:#6B7280;
+    --border:#E5E7EB;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--background);
+    color:var(--text);
+    overflow-x:hidden;
+}
+
+/* ===============================
+   CONTAINER
+==================================*/
+
+.container-custom{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding:0 20px;
+}
+
+/* ===============================
+   NAVBAR
+==================================*/
+
+.navbar-custom{
+    position:sticky;
+    top:0;
+    left:0;
+    width:100%;
+    background:#fff;
+    z-index:1000;
+    border-bottom:1px solid var(--border);
+}
+
+.navbar-custom .container-custom{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    min-height:75px;
+
+}
+
+.logo{
+
+    text-decoration:none;
+
+    color:var(--primary);
+
+    font-size:30px;
+
+    font-weight:700;
+
+}
+
+.btn-login{
+
+    text-decoration:none;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:12px 26px;
+
+    border-radius:10px;
+
+    transition:.3s;
+
+    font-weight:500;
+
+}
+
+.btn-login:hover{
+
+    background:var(--primary-dark);
+
+    color:#fff;
+
+}
+
+/* ===============================
+   HERO
+==================================*/
+
+.hero{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    padding:90px 20px;
+
+}
+
+.hero-content{
+
+    width:100%;
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+.badge-custom{
+
+    display:inline-block;
+
+    background:#DCFCE7;
+
+    color:var(--primary);
+
+    padding:10px 22px;
+
+    border-radius:50px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+.hero h1{
+
+    font-size:clamp(2.8rem,8vw,5.5rem);
+
+    color:var(--primary);
+
+    font-weight:700;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+.hero p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:var(--text-light);
+
+    line-height:1.9;
+
+    font-size:1.1rem;
+
+}
+
+.btn-start{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:16px 40px;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+    font-weight:600;
+
+}
+
+.btn-start:hover{
+
+    background:var(--primary-dark);
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+}
+
+/* ===============================
+   FEATURES
+==================================*/
+
+.features{
+
+    padding:90px 0;
+
+}
+
+.features h2{
+
+    text-align:center;
+
+    margin-bottom:50px;
+
+    font-size:2.2rem;
+
+    font-weight:700;
+
+}
+
+.feature-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+.card-feature{
+
+    background:#fff;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.06);
+
+}
+
+.card-feature:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.card-feature i{
+
+    font-size:55px;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.card-feature h3{
+
+    margin-bottom:15px;
+
+}
+
+.card-feature p{
+
+    color:var(--text-light);
+
+    line-height:1.8;
+
+}
+
+/* ===============================
+   FOOTER
+==================================*/
+
+footer{
+
+    margin-top:80px;
+
+    background:#fff;
+
+    border-top:1px solid var(--border);
+
+    padding:30px;
+
+    text-align:center;
+
+}
+
+/* ==========================================
+   TABLET
+==========================================*/
+
+@media (max-width:992px){
+
+.feature-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.hero{
+
+padding:80px 20px;
+
+}
+
+.hero h1{
+
+font-size:clamp(2.5rem,9vw,4rem);
+
+}
+
+}
+
+/* ==========================================
+   MOBILE
+==========================================*/
+
+@media (max-width:768px){
+
+.logo{
+
+font-size:24px;
+
+}
+
+.btn-login{
+
+padding:10px 18px;
+
+font-size:14px;
+
+}
+
+.hero{
+
+padding:60px 0;
+
+}
+
+.badge-custom{
+
+font-size:13px;
+
+padding:8px 16px;
+
+}
+
+.hero h1{
+
+font-size:clamp(2rem,12vw,3rem);
+
+margin-bottom:20px;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+line-height:1.8;
+
+padding:0 5px;
+
+}
+
+.btn-start{
+
+width:100%;
+
+max-width:300px;
+
+padding:15px;
+
+}
+
+.feature-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.features{
+
+padding:60px 0;
+
+}
+
+.features h2{
+
+font-size:30px;
+
+margin-bottom:30px;
+
+}
+
+.card-feature{
+
+padding:30px;
+
+}
+
+footer{
+
+font-size:14px;
+
+}
+
+}
+
+/* ==========================================
+   HP KECIL
+==========================================*/
+
+@media (max-width:400px){
+
+.hero h1{
+
+font-size:2.2rem;
+
+}
+
+.hero p{
+
+font-size:15px;
+
+}
+
+.logo{
+
+font-size:22px;
+
+}
+
+.btn-login{
+
+padding:8px 14px;
+
+font-size:13px;
+
+}
+
+.badge-custom{
+
+font-size:12px;
+
+padding:7px 14px;
+
+}
+
+}
+
+/* Styling Utama Topbar */
+.topbar {
+    background: #ffffff;
+    padding: 15px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #edf2f7; /* Garis pembatas tipis yang modern */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03); /* Shadow halus */
+}
+
+/* Judul Halaman */
+.page-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #1a202c; /* Warna teks gelap tapi elegan */
+    margin: 0;
+    letter-spacing: -0.5px;
+}
+
+/* Sisi Kanan Topbar */
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Profil Pengguna */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-right: 15px;
+    border-right: 1px solid #e2e8f0; /* Garis pemisah vertikal sebelum tombol menu */
+}
+
+/* Avatar Inisial Bulat */
+.avatar {
+    width: 38px;
+    height: 38px;
+    background-color: #4f46e5; /* Warna Indigo modern */
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(79, 70, 229, 0.2);
+}
+
+/* Info Teks Pengguna */
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin: 0;
+    line-height: 1.2;
+}
+
+.user-role {
+    font-size: 0.75rem;
+    color: #718096;
+    font-weight: 500;
+}
+
+/* Tombol Toggle Sidebar */
+.menu-toggle {
+    font-size: 1.5rem;
+    color: #4a5568;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Efek lingkaran abu-abu tipis saat ikon menu didekati mouse */
+.menu-toggle:hover {
+    background-color: #f7fafc;
+    color: #4f46e5;
+}
